@@ -1,0 +1,24 @@
+# ledgerlite
+
+Plain-text bookkeeping. One entry per line:
+
+```
+2026-07-01 | tesco | groceries | -82.40
+2026-07-03 | acme ltd | income:consulting | 2400.00
+```
+
+## Install
+
+```
+pip install .
+```
+
+## Usage
+
+```
+ledgerlite --file main.ledger
+ledgerlite --file main.ledger --account groceries
+```
+
+Reads a ledger file, parses every entry, and prints a balance report. Dates
+accept ISO (`2026-07-01`) or UK slash (`01/07/2026`) form.
