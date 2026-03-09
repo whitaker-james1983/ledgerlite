@@ -3,6 +3,8 @@
 from dataclasses import dataclass
 from datetime import date
 
+from ledgerlite.dates import parse_date
+
 
 @dataclass(frozen=True)
 class Entry:
@@ -19,7 +21,7 @@ def parse_line(line: str, lineno: int) -> Entry | None:
     parts = [p.strip() for p in line.split("|")]
     if len(parts) != 4:
         raise ValueError(f"line {lineno}: expected 4 fields, got {len(parts)}")
-    when = date.fromisoformat(parts[0])
+    when = parse_date(parts[0])
     return Entry(when=when, payee=parts[1], account=parts[2], amount=float(parts[3]))
 
 
