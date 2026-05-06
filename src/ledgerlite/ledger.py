@@ -18,7 +18,7 @@ def parse_line(line: str, lineno: int) -> Entry | None:
     line = line.strip()
     if not line or line.startswith("#"):
         return None
-    parts = [p.strip() for p in line.split("|")]
+    parts = [" ".join(p.split()) for p in line.split("|")]
     if len(parts) != 4:
         raise ValueError(f"line {lineno}: expected 4 fields, got {len(parts)}")
     when = parse_date(parts[0])

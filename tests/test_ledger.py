@@ -19,3 +19,8 @@ def test_balances_sum_per_account():
     totals = balances(parse_ledger(SAMPLE))
     assert totals["groceries"] == -99.50
     assert totals["income:consulting"] == 2400.00
+
+
+def test_payee_whitespace_normalised():
+    entries = parse_ledger("2026-07-01 |   tesco    extra | groceries | -1.00\n")
+    assert entries[0].payee == "tesco extra"
