@@ -13,6 +13,14 @@ Plain-text bookkeeping. One entry per line:
 pip install .
 ```
 
+## Dev setup
+
+```
+pip install -e .
+pip install pytest
+pytest -q
+```
+
 ## Usage
 
 ```
