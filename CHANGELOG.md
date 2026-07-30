@@ -11,3 +11,7 @@ Payee whitespace normalisation; CLI snapshot tests.
 ## 0.3.0 (2026-07-12)
 
 CI workflow on push and PRs.
+
+## 0.4.0 (2026-07-30)
+
+Issue template; small report formatting fixes.
