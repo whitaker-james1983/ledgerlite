@@ -1,5 +1,9 @@
 # ledgerlite
 
+> ledgerlite lived on my laptop until early August 2026. Commit history is
+> preserved from the local repo; issues and PRs start fresh here.
+
+
 Plain-text bookkeeping. One entry per line:
 
 ```

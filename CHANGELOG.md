@@ -15,3 +15,7 @@ CI workflow on push and PRs.
 ## 0.4.0 (2026-07-30)
 
 Issue template; small report formatting fixes.
+
+## 0.4.1 (2026-08-03)
+
+README migration note; no code changes.
